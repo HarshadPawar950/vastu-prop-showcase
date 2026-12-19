@@ -36,6 +36,13 @@ Admin console ───▶ admin_overview (live funnel, usage, score spread, AI 
 | **Vastu AI service** | The deterministic engine plus **Disha**. Answers are grounded in the knowledge base through retrieval, and what-if questions ("what if I move the kitchen?") are re-run through the engine. The language model is swappable through config (an API model now, a self-hosted model later), and an "extractive" mode works with no model at all. **50 tests** plus a 20-question evaluation set. | TypeScript · Hono · Vitest |
 | **Admin console** | Live funnel (app open → compass → plan check → PDF → chat), checks per day, average score, score spread, most common problem placements, AI health and usage | Plain HTML/CSS/JS (no build step) |
 
+## Android app features (Capacitor build)
+
+- **Vastu compass:** reads the phone's magnetometer and shows the direction on an 8-sector Vastu wheel with 16 zones and 32 padas, plus tilt, reading quality and sun exposure. It asks for a figure-eight calibration and warns that the reading is indicative.
+- **Property calculators:** EMI, home-loan eligibility, an area converter, and a cost sheet with floor rise, GST and stamp duty. The calculation engine has **138 automated tests**.
+- **Lead capture:** an enquiry from the app reaches Dhyaan as a lead.
+- **3D Vastu layout prototype:** shows which zone each room falls in as the flat rotates.
+
 ## Guardrails on the assistant
 
 - Answers only from the knowledge base and engine output. Otherwise it says "I don't have that information" and offers an expert review.
